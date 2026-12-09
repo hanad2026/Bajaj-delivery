@@ -5,13 +5,22 @@
   "start_url": "/Bajaj-delivery/",
   "scope": "/Bajaj-delivery/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "/Bajaj-delivery/IMG_4222.jpeg",
+      "src": "/Bajaj-delivery/IMG_4271.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Bajaj-delivery/IMG_4272.png",
       "sizes": "512x512",
-      "type": "image/jpeg"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
+
