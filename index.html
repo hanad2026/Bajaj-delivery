@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Bajaaj Delivery — Adeeg Degdeg ah & Ammaan ah</title>
 <meta name="claude:search" content="Bajaj Delivery waa app Soomaali ah oo macmiilku ku dalbado adeegyo: suuq ka adeegis, alaab qaadis iyo bajaaj gurigiisa ku imaanaya. Dalabku wuxuu toos ugu furmaa WhatsApp-ka. Muuqaalka waa mobile app cagaaran iyo dahab ah." />
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><link rel="manifest" href="/Bajaj-delivery/manifest.json">
+<meta name="theme-color" content="#0f172a">
+
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -499,7 +501,8 @@ tailwind.config = {
   document.getElementById("btn-dismiss-toast").addEventListener("click", hideToast);
 
   function openModal() { inputOwnerPhone.value = state.ownerWhatsappNumber; waConfigModal.classList.remove("hidden"); }
-  function closeModal() { waConfigModal.classList.add("hidden"); }
+  function closeModal() { 
+  waConfigModal.classList.add("hidden"); }
   document.getElementById("btn-open-wa-config").addEventListener("click", openModal);
   var t1 = document.getElementById("btn-open-settings-top"); if (t1) t1.addEventListener("click", openModal);
   var t2 = document.getElementById("btn-settings-p1"); if (t2) t2.addEventListener("click", openModal);
@@ -526,5 +529,15 @@ tailwind.config = {
   goToScreen(1);
 })();
 </script>
+
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/Bajaj-delivery/sw.js');
+    });
+  }
+</script>
 </body>
+
 </html>
