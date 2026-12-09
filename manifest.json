@@ -1,1 +1,17 @@
-
+{
+  "name": "Bajaaj Delivery",
+  "short_name": "Bajaaj",
+  "description": "Adeeg degdeg ah oo dalabka iyo gaarsiinta Bajaajta ah.",
+  "start_url": "/Bajaj-delivery/",
+  "scope": "/Bajaj-delivery/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/Bajaj-delivery/IMG_4222.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
